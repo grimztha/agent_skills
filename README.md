@@ -5,6 +5,8 @@ This is a personal curated and created collection of AI agent skills that I find
 ## Skills
 
 - `ci-cd-and-automation` — CI/CD pipeline setup and automation
+- `code-review-and-quality` — Multi-axis code review before merging any change
+- `diagram-design` — Branded diagrams as HTML/SVG/PNG, with .drawio/Mermaid/.excalidraw/PlantUML import
 - `ffmpeg-skill` — Video and audio editing with ffmpeg
 - `git-workflow` — Git discipline for AI agents and developers
 - `karpathy-guidelines` — Behavioral guidelines to reduce common LLM coding mistakes
