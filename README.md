@@ -13,4 +13,5 @@ This is a personal curated and created collection of AI agent skills that I find
 - `keep-a-changelog` — Human-readable CHANGELOG.md following Keep a Changelog
 - `security-and-hardening` — Hardening code against common vulnerabilities
 - `semantic-versioning` — Semantic Versioning 2.0.0 releases
+- `skill-creator` — Create, modify, improve, and measure skill performance
 - `using-agent-skills` — Discovering and invoking agent skills
